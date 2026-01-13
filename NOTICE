@@ -1,0 +1,48 @@
+# NOTICE
+
+## Skill Governance Kit
+
+This repository contains original materials and templates for managing AI agent
+skills in hybrid human-AI teams.
+
+## Licensing
+
+- **Code and Templates**: Apache License 2.0 (see LICENSE)
+- **Documentation** (docs/ directory): Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+## Attribution
+
+This framework was developed incorporating general concepts from:
+
+- Artifact-oriented learning methodologies
+- Role-based competency frameworks  
+- Progressive disclosure patterns in AI systems
+- Software development lifecycle best practices
+
+No copyrighted materials from third parties are included in this repository.
+
+## What This Repository DOES NOT Include
+
+- Proprietary methodologies or frameworks
+- Internal processes from any specific organization
+- Copyrighted educational materials
+- Personally identifiable information
+- Real credentials, secrets, or tokens
+- Production configurations
+
+## Disclaimer
+
+THE MATERIALS IN THIS REPOSITORY ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
+
+The examples and templates are illustrative and should be adapted to your specific
+organizational context, security requirements, and compliance obligations.
+
+This repository is not affiliated with or endorsed by any AI provider, including
+Anthropic. References to "Claude" and "Claude Code" are for illustrative purposes
+and describe general patterns applicable to various AI agent systems.
+
+## How to Attribute
+
+When using or adapting these materials, please include attribution such as:
+
+"Based on Skill Governance Kit (https://github.com/[repo]) - Apache 2.0 / CC BY 4.0"

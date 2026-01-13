@@ -1,0 +1,44 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.env
+
+# Node
+node_modules/
+npm-debug.log
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Archives (don't commit packaged versions)
+*.zip
+*.tar.gz
+
+# Local configuration (users should create their own)
+local/
+.local/
+
+# Audit logs (sensitive, should not be in repo)
+audit/logs/
